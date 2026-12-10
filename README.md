@@ -1,6 +1,5 @@
 ## Hi there 👋 I'm Ankit Kumar
 
-I am currently working at Ethara-AI.
 
 I build desktop apps in Java, Python tools for computer vision and job matching (Django), and responsive web pages with HTML, CSS and JavaScript.
 
